@@ -31,13 +31,3 @@ An analytical platform and daemon script suite to monitor system activities in a
 - **Analytic Dashboard**: A Django web console showing real-time event aggregation and threat warnings.
 
 ---
-
-## 📈 GitHub Stats
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=TheoOrigin&show_icons=true&theme=nord&count_private=true" alt="TheoOrigin's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TheoOrigin&layout=compact&theme=nord&hide=html,css" alt="Top Languages" />
-</p>
-
----
-
