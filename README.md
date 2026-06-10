@@ -2,7 +2,7 @@ I like building small tools and software that I can't find
 
 ---
 
-## 🛠️ Tech Stack & Skills
+## 🛠️ Tech Stack
 
 - **Languages**: Rust, C/C++, x86-64 Assembly, Python, Java, PHP
 - **Systems & OS**: Custom memory allocators (Slab/Bump), FAT32 filesystem implementations, Linux system programming
